@@ -152,9 +152,14 @@ export class PhotoGalaxy {
       return { url: x.photos.displayUrl(o.index), title: it.cfg.title, caption: it.cfg.caption, date: it.cfg.date };
     });
     x.rig.controls.enabled = false;
-    x.ui.openLightbox(items, photos.indexOf(c.source), () => {
-      if (x.rig.mode === 'orbit') x.rig.controls.enabled = true;
-    });
+    x.ui.openLightbox(
+      items,
+      photos.indexOf(c.source),
+      () => {
+        if (x.rig.mode === 'orbit') x.rig.controls.enabled = true;
+      },
+      (i) => x.discoverPhoto(photos[i]),
+    );
   }
 
   async close(seq: Sequence) {

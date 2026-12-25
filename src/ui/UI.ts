@@ -772,7 +772,7 @@ export class UI {
     this.galaxyUi.append(head, exit);
   }
 
-  openLightbox(items: LightboxItem[], index: number, onClose?: () => void) {
+  openLightbox(items: LightboxItem[], index: number, onClose?: () => void, onShow?: (index: number) => void) {
     let i = index;
     const box = el('div', 'lightbox');
     box.innerHTML = `
@@ -793,6 +793,7 @@ export class UI {
       box.querySelector('.lb-date')!.textContent = it.date ?? '';
       box.querySelector('h3')!.textContent = it.title;
       box.querySelector('p')!.textContent = it.caption;
+      onShow?.(i);
       if (dir) gsap.fromTo(box.querySelector('.lightbox-frame'), { x: dir * 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.45, ease: 'power2.out' });
     };
     const nav = (d: number) => {

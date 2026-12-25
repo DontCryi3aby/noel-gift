@@ -114,8 +114,11 @@ export interface LoveConfig {
   secret: { title: string; message: string };
   finalLetter: FinalLetter;
   story: StoryTexts;
-  /** Số món cần khám phá để mở món quà cuối. 'all' = tất cả (trừ trái tim bí mật) */
-  unlockFinalGiftAfter: 'all' | number;
+  /**
+   * Khi nào món quà cuối hiện ra (trái tim bí mật không bao giờ bắt buộc):
+   * { photos: 5 } = xem đủ 5 ảnh · 20 = mở đủ 20 món bất kỳ · 'all' = mở hết
+   */
+  unlockFinalGiftAfter: 'all' | number | { photos: number };
   postcard: { title: string; messages: string[] };
   audio: AudioSettings;
   features: FeatureFlags;

@@ -32,7 +32,7 @@ npm run preview   # xem thử bản build tại http://localhost:4173
 | 2 · Santa's Delivery | Ông già Noel + 5 tuần lộc (Rudolph mũi đỏ phát sáng) bay theo đường cong, để lại vệt bụi vàng, thả hộp quà lơ lửng xuống trước mặt em. Em phải tự chạm để mở. |
 | 3 · The Birth of Our Tree | Hộp quà bật nắp → hàng nghìn hạt xoắn ốc bay lên ghép thành cây → thân, tán lá, dây cườm, đèn, quả châu, ảnh và ngôi sao lần lượt hiện ra; camera quay trọn một vòng. |
 | 4 · Explore Our Memories | Kéo xoay, chụm/cuộn để phóng to, chạm hai lần để lại gần. Ảnh polaroid bay ra khỏi cây kèm lời kể; quả châu đỏ = lý do anh yêu em; quả châu vàng = lời chúc; phong thư = lời nhắn; bông tuyết = lời yêu ngẫu nhiên; một **trái tim bí mật** trốn trong hốc lá phía sau cây. Bộ đếm "Đã khám phá X/Y điều yêu thương" (mỗi món tính một lần, trái tim bí mật là phần thưởng thêm). |
-| 5 · The Final Gift | Khám phá hết → ngôi sao rực sáng, dải hạt chạy từ đỉnh xuống gốc, hộp quà đỏ ruy băng vàng hiện ra → mở ra bức thư tình gõ từng chữ. |
+| 5 · The Final Gift | Xem đủ 5 ảnh → ngôi sao rực sáng, dải hạt chạy từ đỉnh xuống gốc, hộp quà đỏ ruy băng vàng hiện ra → mở ra bức thư tình gõ từng chữ. |
 | 6 · Christmas Finale | **Điều ước cuối cùng**: camera lùi xa, ông già Noel bay vòng quanh cây, hạt vàng bay lên thành trái tim khổng lồ, pháo hoa (có cả pháo hoa hình trái tim). |
 | ✦ Epilogue | Tưởng như đã hết… vài giây sau: *"À, anh còn quên mất một điều..."* → toàn bộ đèn trên cây tắt → những hạt ánh sáng từ cây bay lên, ghép thành **tên em** trên bầu trời → *"Trong tất cả những mùa Giáng sinh còn lại của cuộc đời, anh hy vọng mùa nào cũng có em."* → Xem lại / Ở lại bên cây thông. |
 
@@ -84,7 +84,7 @@ photos: [
 (bông tuyết), `secret` (trái tim bí mật), `finalLetter` (bức thư cuối), `story` (lời dẫn từng cảnh),
 `postcard` (lời chúc gợi ý trên thiệp). Số món trên cây = số dòng bạn viết.
 
-`unlockFinalGiftAfter: 20` — mở đủ 20 món (không tính trái tim bí mật) là món quà cuối hiện ra; các món còn lại em vẫn khám phá tiếp được sau phần kết. Đổi thành `'all'` nếu muốn phải mở hết.
+`unlockFinalGiftAfter: { photos: 5 }` — xem đủ 5 ảnh là món quà cuối hiện ra (xem trên cây hay trong Thiên hà ảnh đều tính, mỗi ảnh một lần). Các món chưa mở em vẫn khám phá tiếp được sau phần kết. Cách khác: `20` = mở đủ 20 món bất kỳ, `'all'` = phải mở hết.
 
 ### Nhạc
 

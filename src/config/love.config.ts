@@ -228,9 +228,11 @@ export const loveConfig: LoveConfig = {
     },
   },
 
-  // Mở đủ 20 món (trên tổng số, không tính trái tim bí mật) là món quà cuối hiện ra.
-  // Những món còn lại em vẫn khám phá tiếp được sau phần kết. 'all' = phải mở hết.
-  unlockFinalGiftAfter: 20,
+  // Khi nào món quà cuối hiện ra (những món chưa mở, em vẫn khám phá tiếp được sau phần kết):
+  //   { photos: 5 } = xem đủ 5 ảnh, không bắt buộc mở quả châu, thư, bông tuyết
+  //   20            = mở đủ 20 món bất kỳ
+  //   'all'         = phải mở hết
+  unlockFinalGiftAfter: { photos: 5 },
 
   // Thiệp Giáng sinh (nút "Tạo thiệp")
   postcard: {

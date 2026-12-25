@@ -530,10 +530,22 @@ export class Experience {
     return this.tree.ornaments.filter((o) => o.kind !== 'secret' && o.discovered).length;
   }
 
-  unlockThreshold() {
-    const total = this.requiredTotal();
-    const n = this.cfg.unlockFinalGiftAfter;
-    return n === 'all' ? total : Math.max(1, Math.min(total, Math.floor(n)));
+  /** Đã đủ điều kiện để món quà cuối hiện ra chưa — theo `unlockFinalGiftAfter` trong config */
+  finalGiftReady() {
+    const rule = this.cfg.unlockFinalGiftAfter;
+    const all = this.tree.ornaments.filter((o) => o.kind !== 'secret');
+    const photos = all.filter((o) => o.kind === 'photo');
+    // cây không có ảnh nào thì quay về "mở hết", tránh quà hiện ra ngay từ đầu
+    const onlyPhotos = typeof rule === 'object' && photos.length > 0;
+    const pool = onlyPhotos ? photos : all;
+    const asked = onlyPhotos ? rule.photos : typeof rule === 'number' ? rule : pool.length;
+    const need = Math.min(pool.length, Math.max(1, Math.floor(asked)));
+    return pool.filter((o) => o.discovered).length >= need;
+  }
+
+  /** Ảnh xem lớn trong Thiên hà ảnh cũng tính là đã khám phá */
+  discoverPhoto(o: Ornament) {
+    if (this.markDiscovered(o)) this.updateProgress();
   }
 
   updateProgress() {
@@ -696,7 +708,7 @@ export class Experience {
 
   checkUnlock() {
     if (this.phase !== 'explore' || this.finalGiftOpened || this.mode !== 'none') return;
-    if (this.requiredFound() < this.unlockThreshold()) return;
+    if (!this.finalGiftReady()) return;
     this.mode = 'busy';
     this.run(async (seq) => {
       await playFinalGift(this, seq);
