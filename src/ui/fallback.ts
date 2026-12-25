@@ -47,7 +47,7 @@ export function renderFallback(root: HTMLElement, cfg: LoveConfig, baseUrl: stri
   const letter = document.createElement('div');
   letter.className = 'fb-letter';
   const l = cfg.finalLetter;
-  [l.greeting, ...l.paragraphs, l.closing, l.signature].forEach((t) => {
+  [l.greeting, ...l.paragraphs, l.closing, l.signature].filter(Boolean).forEach((t) => {
     const p = document.createElement('p');
     p.textContent = t;
     letter.append(p);

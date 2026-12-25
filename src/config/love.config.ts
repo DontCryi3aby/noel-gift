@@ -37,8 +37,8 @@ export const loveConfig: LoveConfig = {
     },
     {
       src: 'photos/2aOboRKswtCmycmq8J3hBhrAK4H4BmAgu9NKIQMq.jpg',
-      title: 'Nghiêng đầu',
-      caption: 'Mỗi lần em nghiêng đầu cười như thế này, anh lại thua em thêm một lần nữa.',
+      title: 'Em iuuu',
+      caption: 'Lần sau cần tự giác chụp ảnh xinh gái gửi anh hơn',
       focusY: 0.4,
     },
     {
@@ -57,8 +57,8 @@ export const loveConfig: LoveConfig = {
     },
     {
       src: 'photos/2aOboRKsxKcEv5AaCHcAXFuGFLkMTgHOaxGlAuum.jpg',
-      title: 'Áo hoa',
-      caption: 'Em mặc gì cũng xinh, nhưng xinh nhất vẫn là lúc em nhìn anh như thế này.',
+      title: 'Em iuuu',
+      caption: 'Lần sau cần tự giác chụp ảnh xinh gái gửi anh hơn',
       focusY: 0.33,
     },
     {
@@ -69,20 +69,20 @@ export const loveConfig: LoveConfig = {
     },
     {
       src: 'photos/2aOboRKsxSc6Cx5TWVqSr3fWw8if7P2erW1IigHQ.jpg',
-      title: 'Bó hoa trên đường về',
-      caption: 'Một bó hoa, một con đường quen và có nhau — với anh, thế là đủ cho một buổi tối thật đẹp.',
+      title: 'Bó hoa ngày 8/3',
+      caption: 'Anh hứa sau này sẽ tặng nhiều hoa hơn',
       focusY: 0.45,
     },
     {
       src: 'photos/2aOboRKt2EsHdvD5vAjVjSn49k0lsgCJCChsrTLU.jpg',
-      title: 'Bó hoa Loopy',
-      caption: 'Hoa hồng và những bé Loopy hồng — dễ thương lắm, nhưng vẫn chưa dễ thương bằng em.',
+      title: 'Bó hoa tỏ tình',
+      caption: 'Hôm đó nói nhiều quá, chả nhớ gì, may mắn là em "say yes"',
       focusY: 0.36,
     },
     {
       src: 'photos/2aOboRKswsWjDpOSXi4uGNGUv0Fkw5mJRAzrASg4.jpg',
-      title: 'Tinh nghịch',
-      caption: 'Cô gái hay làm trò của anh. Mỗi tấm ảnh em gửi đều đủ làm anh cười cả ngày.',
+      title: 'Em iuuu',
+      caption: 'Lần sau cần tự giác chụp ảnh xinh gái gửi anh hơn',
       focusY: 0.33,
     },
     {
@@ -96,13 +96,13 @@ export const loveConfig: LoveConfig = {
     {
       src: 'photos/2aOboRKt2DXNXnc5LPrr3FW1NBpE6uyejc3NTn8a.jpg',
       title: 'Một cái thơm',
-      caption: 'Anh có thể chụp hàng trăm tấm ảnh, nhưng tấm nào có em cũng là tấm anh muốn giữ mãi.',
+      caption: 'Ảnh anh thích nhất nên spam nhiều chỗ nhất =))',
       focusY: 0.36,
     },
     {
       src: 'photos/2aOboRKsxJ8C1WBFL960AVM9KKmZt22Ex8JXBllA.jpg',
-      title: 'Gần thật gần',
-      caption: 'Gần đến mức anh thấy rõ nụ cười trong mắt em — và chẳng muốn rời đi chút nào.',
+      title: 'Em iuuu',
+      caption: 'Lần sau cần tự giác chụp ảnh xinh gái gửi anh hơn',
       focusY: 0.32,
     },
     {
@@ -116,8 +116,8 @@ export const loveConfig: LoveConfig = {
     },
     {
       src: 'photos/2aOboRKt2DgkwAege2lVno8P08KTX0nxfqcrebNA.jpg',
-      title: 'Trong mắt nhau',
-      caption: 'Ở gần đến mức chỉ còn thấy đôi mắt — và trong mắt em có anh.',
+      title: 'Ảnh hẹn hò',
+      caption: 'Cute vlin, yêu emmm',
     },
   ],
 
@@ -186,7 +186,7 @@ export const loveConfig: LoveConfig = {
       'Giáng sinh an lành nhé, cô gái của anh.',
     ],
     closing: 'Anh yêu em.',
-    signature: '— Anh',
+    signature: '', // để trống = không hiện chữ ký
   },
 
   // ❿ Lời dẫn của từng phân cảnh

@@ -493,7 +493,9 @@ export class UI {
       segs.push({ e: p, text: para });
     }
     segs.push({ e: wrap.querySelector('.letter-closing')!, text: l.closing });
-    segs.push({ e: wrap.querySelector('.letter-signature')!, text: l.signature });
+    const sign = wrap.querySelector('.letter-signature') as HTMLElement;
+    if (l.signature) segs.push({ e: sign, text: l.signature });
+    else sign.remove();
     const actions = wrap.querySelector('.letter-actions') as HTMLElement;
     const hint = wrap.querySelector('.letter-hint') as HTMLElement;
     let timer: number | null = null;
