@@ -4,12 +4,12 @@ import type { Sequence } from '../../utils/Sequence';
 
 /**
  * Scene 1 — A Christmas Night
- * Màn đen → tuyết rơi → camera trôi qua rừng, trăng lên, đèn lồng lần lượt bừng sáng → lời dẫn → nút bắt đầu.
+ * Màn đen → tuyết rơi → camera trôi qua rừng, trăng lên, đèn lồng lần lượt bừng sáng → tự chuyển sang cảnh ông già Noel.
  * Cây thông CHƯA xuất hiện.
  */
-export async function playIntro(x: Experience, seq: Sequence, replay = false) {
+export async function playIntro(x: Experience, seq: Sequence) {
   x.phase = 'intro';
-  const { rig, world, ui, cfg, engine } = x;
+  const { rig, world, ui, engine } = x;
   const cam = engine.camera;
   const motion = x.quality.reducedMotion ? 0.7 : 1;
   rig.setCinematic();
@@ -20,7 +20,7 @@ export async function playIntro(x: Experience, seq: Sequence, replay = false) {
   ui.setSkip(true);
 
   const W = world.state;
-  const dur = 17 * motion;
+  const dur = 13 * motion;
   const tl = gsap.timeline();
   tl.add(ui.fadeFromBlack(3.2), 0);
   tl.to(W, { sky: 1, duration: 5, ease: 'power1.inOut' }, 0);
@@ -38,25 +38,6 @@ export async function playIntro(x: Experience, seq: Sequence, replay = false) {
   tl.call(() => (world.shootingStars.enabled = true), [], 9);
   seq.track(tl);
 
-  await seq.wait(replay ? 4 : 5.5);
-  await seq.guard(ui.narrate(cfg.story.intro.lines, 'intro', 'lower'));
-  await seq.wait(2.4);
-  await seq.until<void>((resolve) => {
-    ui.showAction(cfg.story.intro.button, () => {
-      // mở khoá âm thanh ngay trong cú chạm của người dùng
-      void x.audio.unlock().then(() => {
-        x.audio.startMusic();
-        x.audio.play('chime', { volume: 0.8 });
-      });
-      resolve();
-    });
-    return () => ui.hideAction();
-  });
-  // nếu em bấm sớm, cho cú máy kết thúc nhanh hơn rồi mới sang cảnh sau
-  void ui.clearNarration(1.2);
-  if (tl.progress() < 1) {
-    tl.timeScale(3);
-    await seq.guard(tl.then(() => undefined));
-  }
-  await seq.wait(0.3);
+  // camera dừng ở khoảng trống là ông già Noel bay tới
+  await seq.wait(dur + 0.3);
 }

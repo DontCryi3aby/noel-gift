@@ -217,16 +217,13 @@ export class Experience {
       else this.rig.resetView();
     };
 
-    // lần chạm đầu tiên sau phần mở đầu => bật âm thanh (khi người xem bỏ qua phần mở đầu)
-    window.addEventListener(
-      'pointerdown',
-      () => {
-        if (this.phase !== 'loading' && this.phase !== 'intro' && !this.audio.ready) {
-          void this.audio.unlock().then(() => this.audio.startMusic());
-        }
-      },
-      { capture: true },
-    );
+    // cú chạm đầu tiên ở bất kỳ đâu => bật âm thanh (trình duyệt không cho tự phát).
+    // Nghe cả lúc nhấc tay: trên điện thoại, nhiều trình duyệt chỉ cho phát tiếng từ thời điểm đó.
+    const wakeAudio = () => {
+      if (this.phase === 'loading' || this.audio.running) return;
+      void this.audio.unlock().then(() => this.audio.startMusic());
+    };
+    ['pointerdown', 'pointerup', 'keydown'].forEach((ev) => window.addEventListener(ev, wakeAudio, { capture: true }));
 
     engine.add((dt, t) => this.update(dt, t));
     if (import.meta.env.DEV) (window as unknown as { __gsap: typeof gsap }).__gsap = gsap;
@@ -420,7 +417,7 @@ export class Experience {
     this.resetToStart();
     this.updateProgress();
     this.run(async (seq) => {
-      await playIntro(this, seq, true);
+      await playIntro(this, seq);
       await playSanta(this, seq);
       await playTreeBirth(this, seq);
       this.enterExplore(false);

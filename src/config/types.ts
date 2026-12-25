@@ -42,7 +42,6 @@ export interface LetterNote {
 }
 
 export interface StoryTexts {
-  intro: { lines: string[]; button: string };
   santa: { line: string; hint: string };
   tree: { line: string };
   explore: {

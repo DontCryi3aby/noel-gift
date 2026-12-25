@@ -191,12 +191,8 @@ export const loveConfig: LoveConfig = {
 
   // ❿ Lời dẫn của từng phân cảnh
   story: {
-    intro: {
-      lines: ['Giữa hàng tỷ người trên thế giới,', 'thật may mắn vì anh đã gặp được em...'],
-      button: 'Bắt đầu điều kỳ diệu',
-    },
     santa: {
-      line: 'Có một người đã nhờ ông già Noel gửi món quà này đến em...',
+      line: 'Chúc mừng Giáng sinh đầu tiên của chúng ta',
       hint: 'Chạm vào hộp quà để mở',
     },
     tree: {

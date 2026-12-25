@@ -37,7 +37,7 @@ async function boot() {
   }
   const quality = detectQuality();
   const fonts = Promise.all([
-    document.fonts.load('italic 400 32px "Cormorant Garamond"', 'Giữa hàng tỷ người'),
+    document.fonts.load('italic 400 32px "Cormorant Garamond"', 'Chúc mừng Giáng sinh'),
     document.fonts.load('400 32px "Be Vietnam Pro"', 'Đã khám phá'),
     document.fonts.load('600 32px "Dancing Script"', 'Kỷ niệm'),
     document.fonts.load('400 32px "Great Vibes"', loveConfig.skyName || loveConfig.girlfriendName),

@@ -28,7 +28,7 @@ npm run preview   # xem thử bản build tại http://localhost:4173
 
 | Cảnh | Nội dung |
 |---|---|
-| 1 · A Christmas Night | Màn đen → tuyết rơi → camera trôi qua rừng, trăng lên, hai hàng đèn lồng lần lượt bừng sáng → lời dẫn → nút **Bắt đầu điều kỳ diệu** (nhạc chỉ bật sau cú chạm này). Cây thông **chưa** xuất hiện. |
+| 1 · A Christmas Night | Màn đen → tuyết rơi → camera trôi qua rừng, trăng lên, hai hàng đèn lồng lần lượt bừng sáng → tự chuyển sang cảnh 2. Nhạc bật ở cú chạm đầu tiên của em (trình duyệt không cho tự phát). Cây thông **chưa** xuất hiện. |
 | 2 · Santa's Delivery | Ông già Noel + 5 tuần lộc (Rudolph mũi đỏ phát sáng) bay theo đường cong, để lại vệt bụi vàng, thả hộp quà lơ lửng xuống trước mặt em. Em phải tự chạm để mở. |
 | 3 · The Birth of Our Tree | Hộp quà bật nắp → hàng nghìn hạt xoắn ốc bay lên ghép thành cây → thân, tán lá, dây cườm, đèn, quả châu, ảnh và ngôi sao lần lượt hiện ra; camera quay trọn một vòng. |
 | 4 · Explore Our Memories | Kéo xoay, chụm/cuộn để phóng to, chạm hai lần để lại gần. Ảnh polaroid bay ra khỏi cây kèm lời kể; quả châu đỏ = lý do anh yêu em; quả châu vàng = lời chúc; phong thư = lời nhắn; bông tuyết = lời yêu ngẫu nhiên; một **trái tim bí mật** trốn trong hốc lá phía sau cây. Bộ đếm "Đã khám phá X/Y điều yêu thương" (mỗi món tính một lần, trái tim bí mật là phần thưởng thêm). |

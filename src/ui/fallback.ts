@@ -12,7 +12,7 @@ export function renderFallback(root: HTMLElement, cfg: LoveConfig, baseUrl: stri
   h1.textContent = 'Merry Christmas';
   const intro = document.createElement('p');
   intro.className = 'fb-intro';
-  intro.textContent = cfg.story.intro.lines.join(' ');
+  intro.textContent = cfg.story.santa.line;
   const grid = document.createElement('div');
   grid.className = 'fb-photos';
   cfg.photos.forEach((p, i) => {

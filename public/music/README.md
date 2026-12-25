@@ -8,4 +8,4 @@ audio: { music: 'music/background.mp3', ... }
 ```
 
 Để trống thì trang dùng hộp nhạc tự tạo (giai điệu Silent Night — thuộc phạm vi công cộng).
-Nhạc chỉ phát sau khi em bấm "Bắt đầu điều kỳ diệu".
+Nhạc phát từ cú chạm đầu tiên của em trên màn hình (trình duyệt không cho tự phát).

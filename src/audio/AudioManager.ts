@@ -42,6 +42,11 @@ export class AudioManager {
     });
   }
 
+  /** Âm thanh đã thật sự được trình duyệt cho phát */
+  get running() {
+    return this.ctx?.state === 'running';
+  }
+
   get ready() {
     return !!this.ctx;
   }
