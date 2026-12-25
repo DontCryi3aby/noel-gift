@@ -1,0 +1,26 @@
+{
+  "name": "christmas-with-you",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Christmas With You — một thế giới Giáng sinh 3D tương tác, làm riêng cho người anh yêu.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/dancing-script": "^5.3.1",
+    "@fontsource/great-vibes": "^5.3.1",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.3"
+  }
+}

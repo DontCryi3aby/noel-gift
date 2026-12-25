@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="theme-color" content="#050B18" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Tiêu đề & mô tả hiển thị khi gửi link qua Messenger / Zalo / iMessage -->
+    <title>Có một món quà dành cho em ✦</title>
+    <meta name="description" content="Một thế giới Giáng sinh nhỏ, được làm riêng cho em. Nhớ bật âm thanh nhé." />
+    <meta property="og:title" content="Có một món quà dành cho em ✦" />
+    <meta property="og:description" content="Mở ra khi em sẵn sàng nhé. Nhớ bật âm thanh." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050b18;
+        overflow: hidden;
+      }
+      #loader {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        background:
+          radial-gradient(ellipse at 50% 38%, rgba(255, 211, 138, 0.08), transparent 55%),
+          radial-gradient(ellipse at 50% 120%, #0b1d3a 0%, #050b18 60%);
+        color: #fff5e1;
+        font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+        transition: opacity 1.4s ease, visibility 1.4s ease;
+      }
+      #loader.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+      #loader .loader-star {
+        width: 84px;
+        height: 84px;
+        filter: drop-shadow(0 0 14px rgba(255, 211, 138, 0.65));
+        animation: loader-float 3.2s ease-in-out infinite;
+      }
+      #loader .loader-star path {
+        fill: none;
+        stroke: #ffd38a;
+        stroke-width: 1.4;
+        stroke-linejoin: round;
+        stroke-dasharray: 260;
+        stroke-dashoffset: 260;
+        animation: loader-draw 2.6s ease-in-out infinite alternate;
+      }
+      #loader .loader-text {
+        font-size: 19px;
+        font-style: italic;
+        letter-spacing: 0.04em;
+        opacity: 0.85;
+        text-align: center;
+        padding: 0 24px;
+      }
+      #loader .loader-bar {
+        width: min(220px, 60vw);
+        height: 1px;
+        background: rgba(255, 245, 225, 0.12);
+        overflow: hidden;
+        border-radius: 1px;
+      }
+      #loader .loader-bar span {
+        display: block;
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, transparent, #ffd38a, #fff5e1);
+        box-shadow: 0 0 10px #ffd38a;
+        transition: width 0.6s ease;
+      }
+      @keyframes loader-draw {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      @keyframes loader-float {
+        50% {
+          transform: translateY(-6px) rotate(4deg);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #loader .loader-star,
+        #loader .loader-star path {
+          animation: none;
+          stroke-dashoffset: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="loader" role="status" aria-live="polite">
+        <svg class="loader-star" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 8 L61 38 L93 39 L67 58 L77 90 L50 71 L23 90 L33 58 L7 39 L39 38 Z" />
+        </svg>
+        <div class="loader-text">Đang gói ghém điều kỳ diệu…</div>
+        <div class="loader-bar"><span></span></div>
+      </div>
+    </div>
+    <noscript>
+      <p style="color: #fff5e1; font-family: Georgia, serif; text-align: center; padding: 40vh 24px 0">
+        Em bật JavaScript lên để mở món quà nhé ✦
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
